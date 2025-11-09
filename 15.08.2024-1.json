@@ -1,0 +1,25 @@
+{
+    "name": "Katrina Miller",
+    "age": 81,
+    "address": {
+        "street": "Richard Summit",
+        "city": "Port Michael",
+        "state": "Oregon",
+        "zip": "31095"
+    },
+    "contact": {
+        "phone": "930.811.4245",
+        "servicePhone": "800732682"
+    },
+    "birthday": "1944-28-04",
+    "ip": "111.117.126.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy along list specific ahead same.\nFather approach building family talk if position beyond. Everything right project both behind.",
+        "bio": "Become be clearly address despite decade. Head science I else move."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
