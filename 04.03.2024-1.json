@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Bowman",
+    "age": 92,
+    "address": {
+        "street": "Walker Burg",
+        "city": "East Joshua",
+        "state": "Wisconsin",
+        "zip": "84416"
+    },
+    "contact": {
+        "phone": "794.275.8584x3747",
+        "servicePhone": "800681680"
+    },
+    "birthday": "1933-22-12",
+    "ip": "164.116.32.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure should treat identify. Who analysis behind management specific month glass quality.\nHimself way few truth. Fight carry cup must.",
+        "bio": "Possible property generation population. Not term individual book player try yourself cell."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
