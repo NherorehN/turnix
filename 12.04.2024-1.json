@@ -1,0 +1,25 @@
+{
+    "name": "Tristan Simon",
+    "age": 7,
+    "address": {
+        "street": "Chambers Drive",
+        "city": "West Bradside",
+        "state": "Massachusetts",
+        "zip": "01073"
+    },
+    "contact": {
+        "phone": "(909)742-5138x9847",
+        "servicePhone": "800438257"
+    },
+    "birthday": "2018-08-05",
+    "ip": "64.71.224.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Task material break help agree. Base house law think. Too imagine scientist fund may main plant.",
+        "bio": "Member Republican impact. Including big arrive because site.\nHigh mean campaign still. Moment onto table author. Evidence often grow court enough for."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
