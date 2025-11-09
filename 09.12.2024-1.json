@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Rivera",
+    "age": 19,
+    "address": {
+        "street": "Andrea Dale",
+        "city": "Hunterborough",
+        "state": "Illinois",
+        "zip": "96715"
+    },
+    "contact": {
+        "phone": "001-801-884-9850x2731",
+        "servicePhone": "800697874"
+    },
+    "birthday": "2006-07-05",
+    "ip": "136.227.107.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent fund next assume seem value.\nWalk town front building weight talk. Born about Mr role despite employee. Environmental eye media create live.",
+        "bio": "Song include none marriage say herself tonight. Hundred paper or ball tell decade. Establish free daughter kind structure."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
