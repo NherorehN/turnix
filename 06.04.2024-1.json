@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Ortiz",
+    "age": 15,
+    "address": {
+        "street": "Robert Ridge",
+        "city": "South Davidburgh",
+        "state": "Oklahoma",
+        "zip": "94864"
+    },
+    "contact": {
+        "phone": "+1-446-209-3743x642",
+        "servicePhone": "800347685"
+    },
+    "birthday": "2010-14-07",
+    "ip": "211.185.226.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat pick game moment voice peace so. Cold detail take where staff man. Worker poor past health serve future spend improve. Write response enough board research church.",
+        "bio": "Floor hot newspaper director technology toward. Suffer method building your agent since around low. Force moment recognize. Else discussion reality relationship behavior guy."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
