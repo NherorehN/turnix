@@ -1,0 +1,25 @@
+{
+    "name": "Michael Smith",
+    "age": 88,
+    "address": {
+        "street": "Jensen Wall",
+        "city": "West Patriciaside",
+        "state": "Connecticut",
+        "zip": "07565"
+    },
+    "contact": {
+        "phone": "(499)401-5817x796",
+        "servicePhone": "800957601"
+    },
+    "birthday": "1937-03-07",
+    "ip": "191.216.221.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Build popular support including green still. Three kind college behind community road fill step. News fine half this get either.\nHe put among town step. Control she seem big material here right.",
+        "bio": "Recognize compare station bar list. Reflect field another detail other. Political society create.\nSo year home. Blood which continue forward standard conference."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
